@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Contraseña</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@700&display=swap');
+
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #8B0000, #330000);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Merriweather', serif;
+      color: white;
+    }
+
+    form {
+      background-color: #2f2f2f;
+      padding: 3rem 3.5rem;
+      width: 400px;
+      border-radius: 12px;
+      box-shadow: 0 8px 25px rgba(139, 0, 0, 0.8);
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      user-select: all;
+    }
+
+    h2 {
+      font-size: 2.8rem;
+      margin-bottom: 2rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+    }
+
+    p {
+      font-size: 3.2rem;
+      font-weight: 900;
+      margin-bottom: 2rem;
+      letter-spacing: 0.15em;
+      color: #ff6666;
+    }
+
+    a {
+      text-decoration: none;
+      font-weight: 700;
+      color: #b22222;
+      font-size: 1.2rem;
+      border: 2px solid #b22222;
+      padding: 0.5rem 1.5rem;
+      border-radius: 8px;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    a:hover {
+      background-color: #b22222;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <form>
+    <h2>Tu contraseña es:</h2>
+    <p th:text="${tucontraseñaes}"></p>
+    <a th:href="@{/}">Volver al registro</a>
+  </form>
+</body>
+</html>
